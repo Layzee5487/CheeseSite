@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About CheeseLand</title>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+            <li><a href="#team">Team</a></li>
+            <li><a href="#mission">Our Mission</a></li>
+            <li><a href="#sign-up">Sign Up</a></li>
+        </ul>
+    </nav>
+    
+    <section id="team">
+        <h2>Our Team</h2>
+        <p>Meet the cheesy minds behind CheeseLand!</p>
+    </section>
+    <section id="mission">
+        <h2>Our Mission</h2>
+        <p>To make the world a cheesier place, one cheese at a time.</p>
+    </section>
+    <section id=""sign-up>
+        <h2>Become a CheeseHead</h2>
+        <form action="/submit" method="POST">
+            <fieldset>
+                <legend>Cheesy Info</legend>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required><br><br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required><br><br>
+            <label for=""password">Password:</label>
+            <input type="password" id="password" name="password" required><br><br>
+            </fieldset>
+            <p>Cheesetype:</p>
+            <div>
+                <input type="radio" id="cheddar" name="cheesetype" value="cheddar">
+                <label for="cheddar" style="margin-right: 20px;">cheddar</label>
+                <input type="radio" id="swiss" name="cheesetype" value="swiss">
+                <label for="swiss" style="margin-right: 20px;">swiss</label><br><br>
+            </div>
+            <p>Accessories To Cheese With:</p>
+            <div>
+                <input type="checkbox" id="knife" name="Accessories" value="knife">
+                <label for="knife">Knife</label>
+                <input type="checkbox" id="board" name="Accessories" value="board">
+                <label for="board">Board</label><br><br>
+            </div>
+            <label for=""cheese-country">Cheese-Country:</label>
+            <select id="cheese-country" name="cheese-country">
+                <option value="usc">United States of Cheese</option>
+                <option value="cheeserow">Cheeserow</option>
+                <option value="brie-zil">Brie-zil</option>
+                <option value="gouda-loupe">Gouda-loupe</option>
+            </select><br><br>
+            <label for="comments">Cheesy Statements:</label><br><br>
+            <textarea id="comments" name="comments" rows="4" cols="50" placeholder="Your cheesy thoughts..."></textarea><br><br>
+            <input type="submit" value="Sign Up">
+        </form> 
+    </section>
+    
+</body>
+<footer>
+    <p>&copy; 2025 CheeseLand. All rights reserved.</p>
+</footer>
+</html>
